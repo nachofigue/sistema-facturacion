@@ -77,7 +77,9 @@ class FacturaApp(ctk.CTk):
             "Balcarce 1167 - Santa Fe, Santa Fe",
             "Javier De La Rosa 241 - Santa Fe, Santa Fe",
             "Juan De Garay 3321 - Santa Fe, Santa Fe",
-            "Remolcador Meteoro 2760 Piso:DIQII Dpto:25 - Santa Fe, Santa Fe"
+            "Remolcador Meteoro 2760 Piso:DIQII Dpto:25 - Santa Fe, Santa Fe",
+            "Autopista Rosario-Santa Fe, Zona Rural 0 - Santo Tome, Santa Fe",
+            "Castellanos 2356 - Santa Fe, Santa Fe"
         ]
 
         self.sucursales_delca = [
